@@ -22,6 +22,10 @@ Brain Battles is a 2 player game in which players are complete in brain training
 ![](http://res.cloudinary.com/dhsavotqt/image/upload/v1506910695/Screen_Shot_2017-10-01_at_7.17.41_PM_ec6hkr.png)
 ### Score Page
 ![](http://res.cloudinary.com/dhsavotqt/image/upload/v1506910696/Screen_Shot_2017-10-01_at_7.17.46_PM_ewwzuz.png)
-Architecture and Technologies 
+### Architecture and Technologies 
 * Vanilla JS for overall structure, game logic and DOM manipulation and rendering
 * Webpack to bundle and serve up various scripts 
+### Bonus/Future Direction
+* More mini games
+* Allow players to play on their own device via LAN
+
